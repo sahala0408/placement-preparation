@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Placement Preparation System</title>
+ 
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+ 
+  
+  <link rel="stylesheet" href="login.css">
+ 
+</head>
+<body>
+ 
+  <div class="card"><!--keeps login form centered and grouped-->
+ 
+
+    <div class="card-header"><!--logical grouping for title-->
+      <h1>Welcome</h1>
+      <h4>To Smart Prep</h4>
+    </div>
+ 
+    <!-- Login Form -->
+    <form action="department.html">
+ 
+
+      <!--used for styling each field-->
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="abcd@gmail.com" required>
+      </div>
+ 
+
+
+      <div class="form-group">
+        <label for="regno">Reg No</label>
+        <input type="text" id="regno" placeholder="IEAVE003" required style="text-transform: uppercase;">
+      </div>
+
+
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password"required>
+      </div>
+ 
+      <button type="submit" class="btn-primary">Login</button>
+ 
+    </form>
+ 
+    <div class="divider">— don't have an account? —</div>
+    <form action="signup.html">
+    <button class="btn-secondary">Create New Account</button>
+    </form>
+  </div>
+ 
+</body>
+</html>
